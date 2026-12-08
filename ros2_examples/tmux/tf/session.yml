@@ -2,7 +2,7 @@ root: ./
 socket_name: mrs
 name: simulation
 attach: false
-# tmux_options: -f /etc/ctu-mrs/tmux.conf
+# tmux_options: -f $(ros2 pkg prefix --share mrs_uav_core)/config/tmux.conf
 startup_window: main
 windows:
   - main:
